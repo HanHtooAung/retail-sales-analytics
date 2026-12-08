@@ -3,6 +3,21 @@ Retail Sales Analytics using Excel, MySQL and Power BI
 
 # Retail Sales Analytics Project
 
+## Dataset Information
+
+- Dataset name: Retail Sales Data
+- Creator: AbdulSalam Odubona
+- Platform: Kaggle
+- License: Open Database License (ODbL) / Database Contents License (DbCL)
+
+The dataset was cleaned and transformed for this portfolio project.
+
+The original dataset source and license are acknowledged.
+
+- [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
+- [DbCL 1.0](https://opendatacommons.org/licenses/dbcl/1-0/)
+
+
 ## Project Overview
 An end-to-end retail sales analytics project using Excel, MySQL, and Power BI to analyze sales performance, product performance, brand revenue, and business insights.
 
